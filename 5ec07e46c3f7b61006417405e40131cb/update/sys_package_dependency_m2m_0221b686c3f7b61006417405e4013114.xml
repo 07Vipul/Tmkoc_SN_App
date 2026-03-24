@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">f4709778d00322105590fd9a5a77e754</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-24 20:58:27</sys_created_on>
+        <sys_id>0221b686c3f7b61006417405e4013114</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="TMKOC" source="x_1037455_tmkoc">5ec07e46c3f7b61006417405e40131cb</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-24 20:58:27</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>
